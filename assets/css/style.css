@@ -1,0 +1,173 @@
+/* ---------- Basic Reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f9fafb;
+    color: #222;
+}
+
+/* ---------- Header ---------- */
+.header {
+    background: white;
+    padding: 0.75rem 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    /* stays at top while scrolling */
+    top: 0;
+    z-index: 1000;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* ---------- Flex Utilities ---------- */
+.d-flex {
+    display: flex;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.align-center {
+    align-items: center;
+}
+
+/* ---------- Logo ---------- */
+.logo img {
+    height: 40px;
+    display: block;
+}
+
+/* ---------- Menu ---------- */
+.menu-bar {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.menu-bar li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.menu-bar li a:hover {
+    color: #ff4d4d;
+    /* hover color */
+}
+
+/* ---------- Register Button ---------- */
+.register-btn {
+    background: #F1C93B;
+    border: none;
+    padding: 0.5rem 1rem;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.register-btn:hover {
+    background: #e33a3a;
+}
+
+/* ---------- Icon Images ---------- */
+.menu-bar img {
+    height: 22px;
+    width: 22px;
+}
+/* ---------- Footer ---------- */
+.site-footer {
+    background: #f4c430; /* Yellow */
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    height: 40px;
+    margin-bottom: 1rem;
+}
+
+.footer-desc {
+    max-width: 500px;
+    margin: 0 auto 1.5rem;
+    color: #333;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.footer-nav {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer-nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.footer-nav a:hover {
+    color: #007f5f; /* Green hover */
+}
+
+.social-links {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+}
+
+.social-links img {
+    height: 22px;
+    width: 22px;
+    transition: transform 0.3s ease;
+}
+
+.social-links a:hover img {
+    transform: scale(1.15);
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .footer-nav {
+        gap: 0.8rem;
+        font-size: 0.9rem;
+    }
+}
+
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+    .menu-bar:nth-of-type(1) {
+        /* Hide middle menu */
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .menu-bar:nth-of-type(2) {
+        gap: 0.8rem;
+    }
+}
